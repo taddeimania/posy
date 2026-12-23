@@ -1,6 +1,10 @@
 Posy is a chord generator for Ableton Live: twelve chords per set, one per key,
 sent out as MIDI. Straight, strummed, held or arpeggiated.
 
+## What's new in 0.3.4
+
+- **Fixed: chord names in the TAKE strip ignored KEY.** With KEY moved, a take showed the chords' original names instead of the ones on the pads. The notes were always right.
+
 ## What's new in 0.3.3
 
 - The macOS build is signed and notarised by Apple, so your DAW loads it straight away, with no quarantine command first.
