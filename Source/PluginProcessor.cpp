@@ -355,7 +355,9 @@ void PosyProcessor::timerCallback()
         TakeChord c;
         c.setNumber = st.setIndex + 1;
         c.key = st.key;
-        c.name = chordName (st.key);
+        // The name as the pad showed it: the stored name moved by KEY, the
+        // same as the notes are.
+        c.name = posy::ui::transposeChordName (chordName (st.key), st.transpose);
         for (int i = 0; i < st.voicing.count; ++i)
             c.notes.add (st.voicing.notes[(size_t) i]);
 

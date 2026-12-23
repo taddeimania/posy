@@ -92,6 +92,7 @@ struct Started
 {
     uint32_t serial = 0;           // moves on every new chord
     int setIndex = 0, key = -1, octave = 0;
+    int transpose = 0;             // KEY when it started, so its name can be transposed to match
     Voicing voicing;
 };
 

@@ -173,6 +173,7 @@ void Player::engage (int64_t time, int key, int octave, int velocity, bool repor
         lastStarted.setIndex = s.setIndex;
         lastStarted.key = key;
         lastStarted.octave = s.followOctave ? octave : 0;
+        lastStarted.transpose = s.voice.transpose;
         lastStarted.voicing = v;
     }
 }

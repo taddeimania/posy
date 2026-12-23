@@ -187,6 +187,9 @@ private:
 
 // Chord-name search helpers (exposed for the browser).
 juce::String normaliseChord (const juce::String&);   // flats to sharps, maj/min to M/m
+// A chord name moved by KEY ("Cm7" +6 -> "F#m7"), as the pads show it. Names
+// you typed for your own pads are left alone.
+juce::String transposeChordName (const juce::String&, int semitones);
 
 // Dialogs for banks, shared by the browser and the editor's buttons.
 void askForName (juce::Component* near, const juce::String& title, const juce::String& initial,

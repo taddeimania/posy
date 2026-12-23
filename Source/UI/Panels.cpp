@@ -1128,4 +1128,8 @@ void whenBankIsSafe (PosyProcessor& proc, Component* near, std::function<void()>
             then();
     }), true);
 }
+String transposeChordName (const String& name, int semitones)
+{
+    return transposeName (name, semitones);
+}
 } // namespace posy::ui
